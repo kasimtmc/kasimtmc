@@ -24,16 +24,16 @@ While I still write core architecture and code by hand, I pragmatically leverage
 ### 🛠️ Tech Stack & Ecosystems
 
 **Languages**
-![Rust](https://shields.io)
-![C++](https://shields.io)
-![Kotlin](https://shields.io)
+<img src="https://shields.io" alt="Rust" /> 
+<img src="https://shields.io" alt="C++20" /> 
+<img src="https://shields.io" alt="Kotlin" />
 
 **Target Platforms**
-![Linux](https://shields.io)
-![Windows](https://shields.io)
-![Android](https://shields.io)
-![Apple](https://shields.io)
-![Web](https://shields.io)
+<img src="https://shields.io" alt="Linux" /> 
+<img src="https://shields.io" alt="Windows" /> 
+<img src="https://shields.io" alt="Android" /> 
+<img src="https://shields.io" alt="Apple Ecosystem" /> 
+<img src="https://shields.io" alt="Web" />
 
 ---
 
@@ -41,5 +41,5 @@ While I still write core architecture and code by hand, I pragmatically leverage
 
 I work full-time on open-source libraries and cross-platform tools to push native UI development forward. If you find my projects useful or want to support the development of KompozR and other tools:
 
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+<a href="https://buymeacoffee.com" target="_blank"><img src="https://shields.io" alt="Buy Me A Coffee" /></a>
 
