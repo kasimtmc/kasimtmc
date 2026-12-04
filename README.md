@@ -1,4 +1,4 @@
-### Hi there, I'm Kasım 👋
+### Hi free folk, I'm Kasım 👋
 
 I am a systems and cross-platform developer building applications and UI libraries for **Linux, Windows, Android, the Apple ecosystem, and the Web**. 
 
