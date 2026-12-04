@@ -24,9 +24,9 @@ While I still write core architecture and code by hand, I pragmatically leverage
 ### 🛠️ Tech Stack & Ecosystems
 
 **Languages**
-![Rust](https://img.shields.io)
-![C++](https://img.shields.io)
-![Kotlin](https://img.shields.io)
+![Rust](https://img.shields.io/badge/rust-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 **Target Platforms**
 ![Linux](https://img.shields.io)
