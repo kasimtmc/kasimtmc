@@ -32,7 +32,7 @@ While I still write core architecture and code by hand, I pragmatically leverage
 **Target Platforms**
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
 [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white)](#)
+[![Android](https://img.shields.io/badge/Android-3DDC84?logo=Android&logoColor=white)](#)
 [![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
 [![Web](https://img.shields.io/badge/web-2ea44f)](#)
 
