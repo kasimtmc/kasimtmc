@@ -1,4 +1,5 @@
 ### Hi there, I'm Kasım 👋
+[![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff)](#)
 
 I am a systems and cross-platform developer building applications and UI libraries for **Linux, Windows, Android, the Apple ecosystem, and the Web**. 
 
@@ -29,11 +30,11 @@ While I still write core architecture and code by hand, I pragmatically leverage
 [![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white)](#)
 
 **Target Platforms**
-![Linux](https://img.shields.io)
-![Windows](https://img.shields.io)
-![Android](https://img.shields.io)
-![Apple](https://img.shields.io)
-![Web](https://img.shields.io)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white)](#)
+[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
+[![Web](https://img.shields.io/badge/platform-web-2ea44f)](#)
 
 ---
 
@@ -41,4 +42,4 @@ While I still write core architecture and code by hand, I pragmatically leverage
 
 I work full-time on open-source libraries and cross-platform tools to push native UI development forward. If you find my projects useful or want to support the development of KompozR and other tools:
 
-[![Buy Me A Coffee](https://img.shields.io)](https://buymeacoffee.com)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com)
