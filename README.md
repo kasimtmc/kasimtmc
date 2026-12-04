@@ -4,7 +4,7 @@ I am a systems and cross-platform developer building applications and UI librari
 
 I specialize in **Rust, C++, and Kotlin**, focusing on high-performance native architectures, custom GPU rendering, and modern declarative user interfaces.
 
-While I still write core architecture and code by hand, I pragmatically leverage **AI agents for testing and debugging**—treating modern tooling as a force multiplier for code quality and engineering velocity rather than a shortcut.
+While I still write core architecture and code by hand, I pragmatically leverage **AI agents for coding, testing and debugging**—treating modern tooling as a force multiplier for code quality and engineering velocity rather than a shortcut.
 
 ---
 
