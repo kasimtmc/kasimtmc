@@ -1,5 +1,4 @@
 ### Hi there, I'm Kasım 👋
-[![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff)](#)
 
 I am a systems and cross-platform developer building applications and UI libraries for **Linux, Windows, Android, the Apple ecosystem, and the Web**. 
 
