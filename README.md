@@ -1,4 +1,4 @@
-### Hi free folk, I'm Kasım 👋
+### Hi there, I'm Kasım 👋
 
 I am a systems and cross-platform developer building applications and UI libraries for **Linux, Windows, Android, the Apple ecosystem, and the Web**. 
 
@@ -24,16 +24,16 @@ While I still write core architecture and code by hand, I pragmatically leverage
 ### 🛠️ Tech Stack & Ecosystems
 
 **Languages**
-<img src="https://shields.io" alt="Rust" /> 
-<img src="https://shields.io" alt="C++20" /> 
-<img src="https://shields.io" alt="Kotlin" />
+![Rust](https://img.shields.io)
+![C++](https://img.shields.io)
+![Kotlin](https://img.shields.io)
 
 **Target Platforms**
-<img src="https://shields.io" alt="Linux" /> 
-<img src="https://shields.io" alt="Windows" /> 
-<img src="https://shields.io" alt="Android" /> 
-<img src="https://shields.io" alt="Apple Ecosystem" /> 
-<img src="https://shields.io" alt="Web" />
+![Linux](https://img.shields.io)
+![Windows](https://img.shields.io)
+![Android](https://img.shields.io)
+![Apple](https://img.shields.io)
+![Web](https://img.shields.io)
 
 ---
 
@@ -41,5 +41,4 @@ While I still write core architecture and code by hand, I pragmatically leverage
 
 I work full-time on open-source libraries and cross-platform tools to push native UI development forward. If you find my projects useful or want to support the development of KompozR and other tools:
 
-<a href="https://buymeacoffee.com" target="_blank"><img src="https://shields.io" alt="Buy Me A Coffee" /></a>
-
+[![Buy Me A Coffee](https://img.shields.io)](https://buymeacoffee.com)
