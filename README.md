@@ -41,4 +41,4 @@ While I still write core architecture and code by hand, I pragmatically leverage
 
 I work full-time on open-source libraries and cross-platform tools to push native UI development forward. If you find my projects useful or want to support the development of KompozR and other tools:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/kasimtmc)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/kasimtmc)    -    [![Github Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-30363D?&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/kasimtmc)
