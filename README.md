@@ -12,7 +12,7 @@ While I still write core architecture and code by hand, I pragmatically leverage
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[KompozR](https://github.com/kasimtmc/KompozR)** | A declarative, cross-platform UI library for **Rust** inspired by Jetpack Compose, featuring custom platform layers and a unified Vulkan/Metal/WebGPU renderer. | `Rust` `Kotlin Syntax` `Vulkan/Metal/WebGPU` |
+| **[KompozR](https://github.com/kasimtmc/KompozR)** | A declarative, cross-platform UI framework for **Rust** inspired by Jetpack Compose, featuring custom platform layers and a unified Vulkan/Metal/WebGPU renderer. | `Rust` `Kotlin Syntax` `Vulkan/Metal/WebGPU` |
 | **[kompoz](https://github.com/kasimtmc/kompoz)** | Cross-platform declarative UI framework for **C++20** in the style of Jetpack Compose — smart recomposition, Material 3, native GPU rendering, and Kotlin syntax (kompozc + LSP) across desktop, Android, and Web. | `C++20` `Vulkan/Metal` `CMake` |
 | **[AirLink](https://github.com/kasimtmc/AirLink)** | Seamless device ecosystem linking Linux, Windows, and Android over local networks—featuring file sharing, SMS/calls, notifications, and remote control. | `Rust` `C++20` `QUIC` `Kompoz` |
 | **[Pas](https://github.com/kasimtmc/Pas)** | A Turkish Rust compiler plugin, LSP server, and browser playground designed to help Turkish speakers learn Rust logic and syntax natively. | `Rust` `Compiler/LSP` `WebAssembly` |
