@@ -17,7 +17,6 @@ While I still write core architecture and code by hand, I pragmatically leverage
 | **[AirLink](https://github.com/kasimtmc/AirLink)** | Seamless device ecosystem linking Linux, Windows, and Android over local networks—featuring file sharing, SMS/calls, notifications, and remote control. | `Rust` `C++20` `QUIC` `Kompoz` |
 | **[Pas](https://github.com/kasimtmc/Pas)** | A Turkish Rust compiler plugin, LSP server, and browser playground designed to help Turkish speakers learn Rust logic and syntax natively. | `Rust` `Compiler/LSP` `WebAssembly` |
 | **[AirChat+](https://github.com/kasimtmc/AirChatPlus)** | Privacy-first, end-to-end encrypted messaging and calling platform over the internet with post-quantum hybrid cryptography and zero metadata logs. | `Rust` `Kotlin` `E2EE` |
-| **[droidserver](https://github.com/kasimtmc/droidserver)** | An Android companion and local server application enabling seamless device-to-PC networking, remote service hosting, and background connectivity. | `Kotlin` `Android` `Local Server` |
 
 ---
 
